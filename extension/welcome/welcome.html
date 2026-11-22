@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Türkçeye Suikast — Hoş geldiniz</title>
+  <link rel="icon" href="../icons/icon32.png" />
+  <link rel="stylesheet" href="welcome.css" />
+  <link rel="stylesheet" href="../content/content.css" />
+</head>
+<body>
+  <header class="hero" data-atp-skip>
+    <div class="hero-inner">
+      <img class="poster" src="../assets/poster.webp" width="720" height="520" alt="Türkçeye Suikast" />
+      <div class="hero-copy">
+        <p class="kicker">Kurulum tamam</p>
+        <h1>Uydurukçayı görün, <em>asıl Türkçeyi</em> seçin.</h1>
+        <p class="lead">
+          Türkçeye Suikast, okuduğunuz sayfalarda uydurma kelimelerin altını çizer.
+          Kelimeye gelince Osmanlı Türkçesinden süzülmüş asıl karşılıkları gösterir;
+          yazı kutusundaysanız seçtiğiniz karşılığı yerine yazar.
+        </p>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="steps" aria-labelledby="how" data-atp-skip>
+      <h2 id="how">Nasıl çalışır?</h2>
+      <ol>
+        <li>
+          <span class="num">1</span>
+          <h3>Altı çizilir</h3>
+          <p>Sözlükteki uydurukça kelimeler, çekimli hâlleriyle birlikte <span class="demo-wave">dalgalı kırmızı</span> çizgiyle işaretlenir. Sayfanın kendisi değişmez.</p>
+        </li>
+        <li>
+          <span class="num">2</span>
+          <h3>Karşılığı görülür</h3>
+          <p>Kelimenin üzerine gelin ya da tıklayın. Kartta asıl karşılıklar, kelimenin ekleri korunarak listelenir: <i>yanıtı</i> → <i>cevabı</i>.</p>
+        </li>
+        <li>
+          <span class="num">3</span>
+          <h3>Yerine yazılır</h3>
+          <p>Bir karşılığa tıklayın; metin değişir. Yanlış oldu mu? Alttaki <b>Geri al</b> düğmesi ya da <kbd>Ctrl</kbd>+<kbd>Z</kbd> yeter.</p>
+        </li>
+      </ol>
+    </section>
+
+    <section class="try" aria-labelledby="try">
+      <h2 id="try" data-atp-skip>Şimdi deneyin</h2>
+      <p class="hint" data-atp-skip>Altı çizili bir kelimenin üzerine gelin ya da tıklayın.</p>
+      <article class="sample">
+        <p>
+          Bu abartı asıl sorun değil. Yaşam boyunca bellek bize her zaman yanıt vermeyebilir.
+          Her öneri bir kanıt ister; bireyin özgür düşüncesi de bir olanak olarak sunuluyor.
+          Toplumsal sorunların çözümü için kapsamlı bir yaklaşım gerekiyor.
+        </p>
+      </article>
+      <label class="field">
+        <span data-atp-skip>Yazı kutusunda deneyin</span>
+        <textarea rows="3" spellcheck="false">Yanıtınızı bekliyorum; bu konuda önemli bir öneri var.</textarea>
+      </label>
+    </section>
+
+    <section class="tips" aria-labelledby="tips" data-atp-skip>
+      <h2 id="tips">Bilmekte fayda var</h2>
+      <div class="tip-grid">
+        <div class="tip">
+          <h3>Araç çubuğuna sabitleyin</h3>
+          <p>Tarayıcının sağ üstündeki yapboz simgesine tıklayın, <b>Türkçeye Suikast</b>'ın yanındaki raptiyeye basın. Simgedeki sayı, sayfadaki işaretli kelime sayısıdır.</p>
+        </div>
+        <div class="tip">
+          <h3>Kısayollar</h3>
+          <p>Kart tıklayarak açıldığında <kbd>1</kbd>–<kbd>9</kbd> ile karşılık seçilir, <kbd>Esc</kbd> kartı kapatır.</p>
+        </div>
+        <div class="tip">
+          <h3>Susturun</h3>
+          <p>Bir kelimeyi ya da bütün siteyi kartın altındaki düğmelerle kapatabilir, eklenti penceresindeki <b>Ayarlar</b>'dan geri açabilirsiniz.</p>
+        </div>
+        <div class="tip">
+          <h3>Gizlilik</h3>
+          <p>Her şey bilgisayarınızda çalışır. Okuduğunuz sayfalar, yazdıklarınız ya da tercihleriniz hiçbir yere gönderilmez.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot" data-atp-skip>
+    <p>Sözlük kaynağı: <a href="https://turkalemiyiz.com/sozluk" target="_blank" rel="noreferrer">turkalemiyiz.com/sozluk</a></p>
+    <p><a href="https://github.com/fkaanuslu/AntiTurkishPurism" target="_blank" rel="noreferrer">Proje sayfası</a></p>
+  </footer>
+
+  <script src="../data/dictionary.js"></script>
+  <script src="../content/matcher.js"></script>
+  <script src="../content/content.js"></script>
+</body>
+</html>

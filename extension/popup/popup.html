@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Türkçeye Suikast</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <header class="mast">
+    <img class="logo" src="../icons/icon48.png" width="40" height="40" alt="" />
+    <div class="brand">
+      <h1 class="name"><span class="name-a">Türkçeye</span> <span class="name-b">Suikast</span></h1>
+      <p class="tagline">Uydurukçanın altını çizer</p>
+    </div>
+    <label class="power" title="Eklentiyi aç / kapat">
+      <span class="sr">Eklenti açık</span>
+      <input type="checkbox" id="enabled" class="switch switch-on-red" role="switch" />
+    </label>
+  </header>
+
+  <section class="status" aria-live="polite">
+    <div class="figure">
+      <span class="count" id="count">–</span>
+      <span class="count-label" id="count-label">Sayfaya bakılıyor…</span>
+    </div>
+    <p class="note" id="note" hidden></p>
+    <div class="site-row" id="site-row" hidden>
+      <span class="site-name" id="site-name"></span>
+      <label class="site-toggle">
+        <span>Bu sitede çalışsın</span>
+        <input type="checkbox" id="site-enabled" class="switch" role="switch" />
+      </label>
+    </div>
+    <button type="button" class="btn" id="reload" hidden>Sayfayı yenile</button>
+  </section>
+
+  <nav class="tabs" role="tablist" aria-label="Bölümler">
+    <button type="button" role="tab" id="tab-page" aria-controls="panel-page" aria-selected="true">Bu sayfa</button>
+    <button type="button" role="tab" id="tab-dict" aria-controls="panel-dict" aria-selected="false" tabindex="-1">Sözlük</button>
+    <button type="button" role="tab" id="tab-settings" aria-controls="panel-settings" aria-selected="false" tabindex="-1">Ayarlar</button>
+  </nav>
+
+  <section class="panel" id="panel-page" role="tabpanel" aria-labelledby="tab-page">
+    <ul class="rows" id="words"></ul>
+    <p class="empty" id="words-empty" hidden></p>
+  </section>
+
+  <section class="panel" id="panel-dict" role="tabpanel" aria-labelledby="tab-dict" hidden>
+    <div class="search">
+      <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5" /><path d="M13 13l4 4" /></svg>
+      <input id="q" type="search" placeholder="Ara: yanıt, olanak, sorun…" autocomplete="off" spellcheck="false" aria-label="Sözlükte ara" />
+    </div>
+    <div class="dict-meta">
+      <span id="dict-meta"></span>
+      <button type="button" class="link-btn" id="shuffle">Başka göster</button>
+    </div>
+    <ul class="rows" id="entries"></ul>
+  </section>
+
+  <section class="panel" id="panel-settings" role="tabpanel" aria-labelledby="tab-settings" hidden>
+    <label class="setting">
+      <span><b>Üzerine gelince kartı aç</b><small>Kapalıysa kart yalnız tıklayınca açılır.</small></span>
+      <input type="checkbox" id="hover" class="switch" role="switch" />
+    </label>
+    <h2 class="sub">Kapatılan siteler</h2>
+    <ul class="list" id="sites"></ul>
+    <h2 class="sub">Gizlenen kelimeler</h2>
+    <ul class="list" id="muted"></ul>
+    <button type="button" class="link-btn danger" id="reset">Tüm tercihleri sıfırla</button>
+  </section>
+
+  <footer class="foot">
+    <span id="dict-count">Sözlük</span>
+    <span class="dot" aria-hidden="true">·</span>
+    <a href="https://turkalemiyiz.com/sozluk" target="_blank" rel="noreferrer">Kaynak</a>
+    <span class="dot" aria-hidden="true">·</span>
+    <a href="../welcome/welcome.html" target="_blank">Nasıl kullanılır?</a>
+    <span class="version" id="version"></span>
+  </footer>
+
+  <script src="../data/dictionary.js"></script>
+  <script src="../content/matcher.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

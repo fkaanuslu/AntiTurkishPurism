@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Deneme sayfası</title>
+  <!--
+    Geliştirme ve uçtan uca test sayfası. Eklenti kurulu değilken betikleri doğrudan yükler.
+    Çalıştırmak için depo kökünde:  python -m http.server 8765  ->  http://localhost:8765/demo/
+  -->
+  <link rel="stylesheet" href="../extension/content/content.css" />
+  <style>
+    :root { color-scheme: light; --ink: #1e1a16; --muted: #6f675e; --paper: #f7f4ef; --line: #e3d9cc; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font: 19px/1.55 Georgia, "Iowan Old Style", "Palatino Linotype", serif; }
+    main { width: min(40rem, calc(100% - 32px)); margin: 40px auto 64px; }
+    h1 { margin: 0 0 8px; font-size: 34px; line-height: 1.15; letter-spacing: -0.03em; font-weight: 600; }
+    .kicker { margin: 0 0 28px; color: var(--muted); font: 14px "Segoe UI", system-ui, sans-serif; }
+    p { margin: 0 0 16px; }
+    form { margin-top: 28px; padding-top: 20px; border-top: 1px solid var(--line); display: flex; flex-direction: column; gap: 14px; font: 14px "Segoe UI", system-ui, sans-serif; }
+    label { display: flex; flex-direction: column; gap: 6px; color: var(--muted); }
+    input, textarea, [contenteditable="true"] { width: 100%; border: 1px solid #d9d0c4; border-radius: 8px; background: #fff; color: var(--ink); font: 16px/1.45 "Segoe UI", system-ui, sans-serif; padding: 10px 12px; }
+    textarea { min-height: 120px; resize: vertical; }
+    [contenteditable="true"] { min-height: 72px; }
+    a { color: #0a7476; }
+    .row { display: flex; gap: 8px; }
+    .row > * { flex: 1; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Bir deneme metni</h1>
+    <p class="kicker">Altı çizili kelimeye tıkla. Seçtiğin karşılık olduğu yerde değişir.</p>
+    <p id="p1">
+      Bu abartı asıl sorun değil. Yaşam boyunca bellek bize yanıt vermeyebilir.
+      Her öneri bir kanıt ister. Bireyin payı ayrı duruyor. Birey olmak bir olanak gibi anlatılıyor.
+    </p>
+    <p id="p2">
+      İşler aşama aşama yürüsün. Genel müdür de aynı dili kullanıyor.
+      Aralık soğuktu, Ekim'i ayrıca andılar.
+      abartının hali ve abartılı bir cümle ile sorunu büyütmek ayrı kalsın.
+      Bu us, bu oy ve bu il kısa söz. Tüm yön aynı kalsın.
+    </p>
+    <p id="p3">Bağlantı içindeki kelime: <a href="#hedef" id="link">bu sorunu okuyun</a>.</p>
+    <p id="dynamic"></p>
+
+    <form onsubmit="return false">
+      <label>
+        Tek satır
+        <input id="line" type="text" value="Burada bir sorun var" autocomplete="off" />
+      </label>
+      <label>
+        Yazı
+        <textarea id="piece" placeholder="Buraya abartı yaz">Yaşam kısa, öneri çok.</textarea>
+      </label>
+      <label>
+        Düzenlenebilir alan
+        <div id="editable" contenteditable="true">Buraya yanıt yaz.</div>
+      </label>
+      <label>
+        Geri yazan kutu (React benzeri denetimli kutu)
+        <input id="reactish" type="text" value="Burada bir sorun var" autocomplete="off" />
+      </label>
+      <div class="row">
+        <input id="email" type="email" value="sorun@ornek.com" aria-label="E-posta" />
+        <input id="password" type="password" value="sorun" aria-label="Parola" />
+      </div>
+    </form>
+    <div id="shadow-host"></div>
+  </main>
+  <script src="../extension/data/dictionary.js"></script>
+  <script src="../extension/content/matcher.js"></script>
+  <script src="../extension/content/content.js"></script>
+  <script>
+    // Gölge DOM içindeki metin de taranmalı.
+    document.querySelector("#shadow-host").attachShadow({ mode: "open" }).innerHTML = "<p>Gölge içinde bir öneri var.</p>";
+    window.addEventListener("load", () => {
+      const box = document.querySelector("#reactish");
+      let model = box.value;
+      box.addEventListener("input", () => { model = box.value; });
+      setInterval(() => { if (box.value !== model) box.value = model; }, 40);
+      ATP.start({ entries: ATP_DICTIONARY.entries, settings: { enabled: true } });
+      // Sonradan eklenen içerik de işaretlenmeli.
+      setTimeout(() => { document.querySelector("#dynamic").textContent = "Sonradan gelen bir yanıt ve yeni bir sorun."; }, 600);
+    });
+  </script>
+</body>
+</html>

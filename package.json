@@ -1,0 +1,14 @@
+{
+  "name": "turkceye-suikast",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sayfadaki uydurukça kelimelerin altını çizen Chrome eklentisi",
+  "scripts": {
+    "build:dict": "python tools/build_dictionary.py",
+    "test": "node --test tests/matcher.test.js",
+    "e2e": "node tests/e2e.mjs",
+    "store:assets": "node tools/store_assets.mjs",
+    "package": "python tools/package.py",
+    "check": "python tools/package.py --check"
+  }
+}

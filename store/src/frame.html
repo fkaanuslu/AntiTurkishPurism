@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <title>Mağaza görseli</title>
+  <!-- tools/store_assets.mjs bu sayfayı parametrelerle açıp ekran görüntüsünü alır. -->
+  <style>
+    :root {
+      --red: #c1100f; --red-deep: #7f0a09; --teal: #20cbce; --yellow: #fccf0b;
+      --display: "Bahnschrift Condensed", "Bahnschrift", "Roboto Condensed", "Arial Narrow", sans-serif;
+      --sans: "Segoe UI", system-ui, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; height: 100%; }
+    body {
+      overflow: hidden;
+      background:
+        radial-gradient(80% 120% at 0% 0%, rgba(255, 255, 255, .12), transparent 60%),
+        radial-gradient(60% 80% at 100% 100%, rgba(0, 0, 0, .25), transparent 70%),
+        linear-gradient(135deg, var(--red), var(--red-deep));
+      color: #fff; font-family: var(--sans);
+    }
+    .shot { display: flex; align-items: center; gap: 44px; height: 100%; padding: 0 44px 0 56px; }
+    .copy { flex: 0 0 330px; }
+    .copy .logo { width: 56px; height: 56px; border-radius: 12px; box-shadow: 0 0 0 2px rgba(255,255,255,.2); }
+    h1 { margin: 22px 0 0; font: 700 50px/0.98 var(--display); font-stretch: condensed; text-transform: uppercase; color: var(--teal); }
+    h1 em { font-style: normal; color: var(--yellow); }
+    .copy p { margin: 18px 0 0; font-size: 19px; line-height: 1.5; color: rgba(255,255,255,.9); }
+    .window { position: relative; flex: 0 0 820px; border-radius: 12px; overflow: hidden; background: #fff; box-shadow: 0 30px 70px -20px rgba(0,0,0,.6), 0 0 0 1px rgba(0,0,0,.1); }
+    .bar { display: flex; align-items: center; gap: 8px; height: 36px; padding: 0 14px; background: #ecebe9; border-bottom: 1px solid #dad8d4; }
+    .bar i { width: 11px; height: 11px; border-radius: 50%; background: #d6d3cf; }
+    .bar .url { flex: 1; margin-left: 12px; height: 22px; border-radius: 999px; background: #fff; color: #777; font: 12px/22px var(--sans); padding: 0 12px; }
+    .bar .ext { width: 22px; height: 22px; border-radius: 5px; background: center / cover no-repeat; }
+    .page { display: block; width: 820px; height: auto; }
+    .popup { position: absolute; top: 44px; right: 12px; width: 360px; border-radius: 10px; box-shadow: 0 18px 50px -10px rgba(0,0,0,.45), 0 0 0 1px rgba(0,0,0,.12); }
+    .dim::after { content: ""; position: absolute; inset: 36px 0 0; background: rgba(255,255,255,.0); }
+
+    /* tanıtım döşemeleri */
+    .tile { display: flex; align-items: center; height: 100%; }
+    .small { justify-content: center; }
+    .small img { height: 232px; border-radius: 12px; box-shadow: 0 16px 34px -12px rgba(0,0,0,.65); }
+    .marquee { gap: 64px; padding: 0 90px; }
+    .marquee img { height: 420px; border-radius: 16px; box-shadow: 0 30px 60px -20px rgba(0,0,0,.6); }
+    .marquee h1 { margin: 0; font-size: 82px; }
+    .marquee p { margin: 22px 0 0; max-width: 24em; font-size: 26px; line-height: 1.45; color: rgba(255,255,255,.92); }
+  </style>
+</head>
+<body>
+  <div id="root"></div>
+  <script src="frame.js"></script>
+</body>
+</html>

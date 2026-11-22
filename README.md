@@ -69,3 +69,38 @@ Cemil Meriç (a leading Turkish intellectual) said that the dictionary forms the
 The essential issue for our nation’s survival is the “national language.” Our state must revive the genuine Turkish language in textbooks and radio-television programs. Otherwise, our language, which is the fundamental element of our national unity, will disappear, and serious intellectuals, writers, and poets will no longer emerge.
 
 Written by [Numan Aydoğan Ünal](https://www.turkeytribune.com/author/numanaunal/)
+
+---
+
+## Chrome eklentisi: Türkçeye Suikast
+
+[`extension/`](extension/) klasöründeki eklenti, sayfalardaki uydurukça kelimelerin altını çizer. Kelimenin üzerine gelince ya da tıklayınca asıl Türkçe karşılıklarını gösterir; seçilen karşılığı yerine yazar. Sözlük [`dictionary.xlsx`](dictionary.xlsx)'ten üretilir. Gizlilik: [PRIVACY.md](PRIVACY.md).
+
+| Klasör / dosya | İçerik |
+|---|---|
+| `extension/` | Eklentinin kendisi (Manifest V3). Mağazaya bu klasörün ZIP'i yüklenir. |
+| `extension/content/matcher.js` | Eşleştirme motoru: çekimli hâlleri tanır, karşılığı aynı eklerle çekimler. |
+| `extension/content/content.js` | Sayfadaki işaretler, karşılık kartı, yerine yazma, geri alma. |
+| `extension/background.js` | Simge rozeti (kelime sayısı), kurulumda açık sekmelere yükleme. |
+| `extension/popup/` | Eklenti penceresi: sayfa özeti, sözlük araması, ayarlar. |
+| `tools/build_dictionary.py` | `dictionary.xlsx` → `extension/data/dictionary.js` |
+| `tools/package.py` | Denetim + `dist/turkceye-suikast-<sürüm>.zip` |
+| `tools/store_assets.mjs` | Mağaza ekran görüntüleri ve tanıtım görselleri (`store/`) |
+| `store/listing.md` | Mağaza formu için hazır metinler |
+| `tests/` | Birim testleri ve gerçek Chrome'da uçtan uca testler |
+| `demo/` | Eklentisiz deneme sayfası |
+
+### Geliştirme
+
+```bash
+python -m pip install openpyxl pillow   # bir kez
+
+npm run build:dict     # sözlüğü Excel'den yeniden üret (Excel'i her değiştirdiğinizde)
+npm test               # eşleştirme motoru birim testleri
+npm run e2e            # Chrome'da uçtan uca testler (Chrome kurulu olmalı)
+npm run package        # denetle ve dist/ altında mağaza ZIP'ini üret
+```
+
+Eklentiyi elle denemek için: `chrome://extensions` → sağ üstten **Geliştirici modu** → **Paketlenmemiş öğe yükle** → `extension` klasörü.
+
+Yeni sürüm yayımlarken `extension/manifest.json` içindeki `version` değerini artırın, `npm run package` çalıştırın ve yeni ZIP'i mağaza panelinden yükleyin.

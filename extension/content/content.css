@@ -1,0 +1,12 @@
+/* Türkçeye Suikast: sayfa metnine dokunmadan çizilen işaretler (CSS Custom Highlight API). */
+::highlight(atp-mark) {
+  text-decoration-line: underline;
+  text-decoration-style: wavy;
+  text-decoration-color: #d7261e;
+  text-decoration-thickness: 1.5px;
+}
+
+::highlight(atp-flash) {
+  background-color: rgba(252, 207, 11, 0.6);
+  color: #1c1714;
+}
