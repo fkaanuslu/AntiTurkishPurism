@@ -18,6 +18,11 @@ import sys
 import zipfile
 from pathlib import Path
 
+# Windows konsolları (cp1252 vb.) Türkçe harflerde çökmesin.
+for _stream in (sys.stdout, sys.stderr):
+    if hasattr(_stream, "reconfigure"):
+        _stream.reconfigure(encoding="utf-8", errors="replace")
+
 ROOT = Path(__file__).resolve().parent.parent
 EXT = ROOT / "extension"
 DIST = ROOT / "dist"

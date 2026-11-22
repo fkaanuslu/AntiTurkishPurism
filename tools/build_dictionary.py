@@ -22,6 +22,11 @@ import sys
 import unicodedata
 from pathlib import Path
 
+# Windows konsolları (cp1252 vb.) Türkçe harflerde çökmesin.
+for _stream in (sys.stdout, sys.stderr):
+    if hasattr(_stream, "reconfigure"):
+        _stream.reconfigure(encoding="utf-8", errors="replace")
+
 try:
     import openpyxl
 except ImportError:  # pragma: no cover

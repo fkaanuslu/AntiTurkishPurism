@@ -15,32 +15,25 @@ Yüklenecek dosya: `dist/turkceye-suikast-1.0.0.zip` (`python tools/package.py` 
 **Özet / Summary:** manifestten otomatik gelir (132 karakter sınırı):
 > Sayfadaki uydurukça kelimelerin altını çizer; tıklayınca asıl Türkçe karşılığını gösterir, isterseniz yerine yazar.
 
-**Ayrıntılı açıklama / Description:**
+**Ayrıntılı açıklama / Description:** (aynı metin `store/description.txt` dosyasında da var)
 
 ```
-Türkçeye Suikast, okuduğunuz web sayfalarında uydurukça kelimeleri bulur ve altlarını dalgalı kırmızı bir çizgiyle işaretler. Kelimenin üzerine geldiğinizde ya da tıkladığınızda, Osmanlı Türkçesinden süzülmüş yerleşik Türkçe karşılıkları küçük bir kartta görürsünüz.
+Türkçe, dünyada en çok konuşulan 5. dildir. 12 milyon kilometrekarede, yaklaşık 300 milyon insan Türkçe konuşmaktadır. Birçok yabancı Türkolog ve filolog, ana dilimiz Türkçenin mükemmelliği karşısında hayranlıklarını ifade etmektedirler.
 
-NASIL ÇALIŞIR
-• Altı çizilir: Sözlükteki kelimeler çekimli hâlleriyle birlikte işaretlenir (yanıt, yanıtı, yanıtlarınızı…). Sayfanın düzeni bozulmaz.
-• Karşılığı görülür: Kart, kelimenin eklerini koruyarak karşılıkları listeler: “yanıtınızı” → “cevabınızı”, “sorunun” → “meselenin”.
-• Yerine yazılır: Bir karşılığa tıklayın, metin değişsin. Yazı kutularında, e-posta ve mesaj alanlarında da çalışır. Geri al düğmesi ya da Ctrl+Z ile eski hâline döner.
+Mesela A. Toynbee; Orta Asya’dan gelen göçebe Türklerin sayı üstünlükleri olmamasına rağmen iki asır gibi kısa bir sürede Anadolu’yu Türkleştirmesinin, zorla ve kılıç kuvvetiyle olmadığını belirterek: “Bu, Türk dilinin fevkalade gücü ile meydana gelmiştir.” demektedir.
 
-ÖZELLİKLER
-• 2.600'ü aşkın maddelik sözlük, eklentinin içinde gelir; internet bağlantısı gerektirmez.
-• Eklenti simgesindeki sayı, sayfadaki işaretli kelime sayısını gösterir.
-• Eklenti penceresinde sayfadaki kelimelerin listesi bulunur; bir kelimeye tıklayınca sayfada yerine gidilir.
-• Sözlükte arama: Uydurukça kelimeyle ya da Türkçe karşılığıyla arayabilirsiniz.
-• Bir kelimeyi ya da bütün bir siteyi tek tıkla susturabilir, istediğinizde geri açabilirsiniz.
-• Kısayollar: Kart açıkken 1–9 ile karşılık seçilir, Esc kartı kapatır.
-• Açık ve koyu tema desteği.
+20. asrın başına kadar Türk Dünyasında alfabe ve dil birliği vardı. Adriyatik’ten Çin Seddi’ne kadar Türkçe yazarak, konuşarak gidilebiliyordu. İstanbul’da çıkan bir gazete ve dergi, Bakü, Kırım, Kazan, Taşkent, Kaşgar ve Kerkük gibi Türk yurtlarında okunup anlaşılabiliyordu.
 
-GİZLİLİK
-Her şey bilgisayarınızda çalışır. Okuduğunuz sayfalar, yazdıklarınız ya da tercihleriniz hiçbir sunucuya gönderilmez. Eklentide reklam, analiz ya da izleme kodu yoktur.
+Türk milletinin tarihte maruz kaldığı en büyük facialardan biri de geçen asrın ilk çeyreğinde başlayan ve günümüzde de devam etmekte olan “öztürkçe” denilen “uydurma” dil furyasıdır.
 
-NOT
-Google Dokümanlar gibi metni tuvale çizen düzenleyicilerde kelimeler işaretlenemez. Tarayıcının kendi sayfalarında ve Chrome Web Mağazası'nda eklentiler çalıştırılamaz.
+Üstad Necip Fazıl da bu faciayı şöyle dile getirmiştir:
 
-Sözlük kaynağı: turkalemiyiz.com/sozluk
+Ruhsal, parasal, soyut, boyut, yaşam, eğilim.
+Ya bunlar Türkçe değil, yahut ben Türk değilim.
+Oysa hâlis Türk benim, bunlar işgalcilerim.
+Allah Türk’ü korusun, yalnız bunu dilerim.
+
+Bu tahribatı dile getiren ilim ve fikir erbâbının yazılarını bir araya getiren Türkçeye Suikast! kitabından ilhamla, bu birikimi Türk kültürüne bir hizmet olmak üzere uygulama hâline getirdik: Okuduğunuz sayfalardaki uydurma kelimelerin altı çizilir, asıl Türkçe karşılıkları gösterilir.
 ```
 
 **Kategori / Category:** Eğitim (Education). Bu yoksa: Araçlar (Tools)
