@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Türkçeye Suikast — Gizlilik Politikası</title>
+  <meta name="description" content="Türkçeye Suikast tarayıcı eklentisinin gizlilik politikası: hiçbir veri toplanmaz, saklanmaz ya da gönderilmez." />
+  <style>
+    :root { --bg: #ffffff; --fg: #1c1b1a; --soft: #5c5853; --line: #e6e1da; --accent: #c1100f; --head: #f7f3ee; }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg: #171615; --fg: #ece8e2; --soft: #a8a29b; --line: #34312e; --accent: #ff6b5e; --head: #201f1d; }
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+    main { max-width: 760px; margin: 0 auto; padding: 40px 16px 64px; }
+    h1 { font-size: 1.9rem; line-height: 1.25; margin: 0 0 6px; }
+    h2 { font-size: 1.25rem; margin: 2.2em 0 .6em; padding-top: .2em; border-top: 1px solid var(--line); padding-top: 1.2em; }
+    h3 { font-size: 1.05rem; margin: 2em 0 .4em; }
+    .date { color: var(--soft); margin: 0 0 1.6em; }
+    a { color: var(--accent); }
+    code { font: .92em ui-monospace, Consolas, monospace; background: var(--head); padding: .1em .35em; border-radius: 4px; }
+    .box { background: var(--head); border-left: 4px solid var(--accent); border-radius: 6px; padding: 12px 18px; }
+    .box ul { margin: 0; padding-left: 1.2em; }
+    table { width: 100%; border-collapse: collapse; margin: .6em 0; }
+    th, td { text-align: left; vertical-align: top; padding: 8px 10px; border-bottom: 1px solid var(--line); }
+    th { background: var(--head); }
+    .en { color: var(--soft); }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Türkçeye Suikast — Gizlilik Politikası</h1>
+  <p class="date">Son güncelleme: 22 Kasım 2026</p>
+
+  <p>Türkçeye Suikast, web sayfalarındaki uydurukça kelimelerin altını çizen ve bu kelimelerin yerleşik Türkçe karşılıklarını gösteren bir tarayıcı eklentisidir. Bu belge, eklentinin hangi verilere eriştiğini ve bunlarla ne yaptığını açıklar.</p>
+
+  <h2>Kısaca</h2>
+  <div class="box">
+    <ul>
+      <li>Eklenti <strong>hiçbir veriyi toplamaz, saklamaz ya da dışarı göndermez.</strong></li>
+      <li>Her işlem <strong>yalnızca sizin bilgisayarınızda</strong> yapılır.</li>
+      <li>Eklentinin sunucusu yoktur, kullanıcı hesabı yoktur. İçinde analiz, reklam ya da izleme kodu bulunmaz.</li>
+    </ul>
+  </div>
+
+  <h2>Eklentinin eriştiği bilgiler</h2>
+  <p><strong>Sayfa metni.</strong> Uydurukça kelimeleri bulabilmek için eklenti, ziyaret ettiğiniz sayfalardaki görünür metni okur. Yazı kutularına yazdığınız metni de yalnız o kutu odaktayken okur. Bu metin, eklentiyle birlikte gelen sözlükle bilgisayarınızda karşılaştırılır. Metin hiçbir yere gönderilmez, kaydedilmez ve kayıt tutulmaz. Karttan bir karşılık seçtiğinizde eklenti yalnız o kelimeyi değiştirir.</p>
+  <p><strong>Tercihleriniz.</strong> Şunlar tarayıcınızın yerel eklenti deposunda (<code>chrome.storage.local</code>) saklanır ve bilgisayarınızdan çıkmaz:</p>
+  <ul>
+    <li>eklentinin açık ya da kapalı olduğu,</li>
+    <li>"üzerine gelince kartı aç" ayarı,</li>
+    <li>gizlediğiniz kelimelerin listesi,</li>
+    <li>kapattığınız sitelerin adları (ör. <code>ornek.com</code>).</li>
+  </ul>
+  <p>Bu verileri eklenti penceresindeki <strong>Ayarlar → Tüm tercihleri sıfırla</strong> ile ya da eklentiyi kaldırarak silebilirsiniz.</p>
+
+  <h2>İzinler ve nedenleri</h2>
+  <table>
+    <thead><tr><th>İzin</th><th>Neden</th></tr></thead>
+    <tbody>
+      <tr><td>Tüm <code>http</code>/<code>https</code> sitelerinde çalışma</td><td>Eklentinin tek işlevi, okuduğunuz herhangi bir sayfadaki uydurukça kelimeleri işaretlemektir.</td></tr>
+      <tr><td><code>storage</code></td><td>Yukarıda sayılan tercihleri yalnız bu cihazda saklamak için.</td></tr>
+      <tr><td><code>scripting</code></td><td>Eklenti kurulduğunda ya da güncellendiğinde o an açık olan sekmelerde de çalışabilmek için. Böylece sayfaları yenilemeniz gerekmez.</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Üçüncü taraflar</h2>
+  <p>Eklenti hiçbir üçüncü tarafla veri paylaşmaz, veri satmaz ve kredi değerlendirmesi gibi ilgisiz amaçlarla veri kullanmaz. Uzaktan kod yüklemez; çalışan kodun tamamı eklenti paketinin içindedir.</p>
+  <p>Eklenti penceresindeki "Kaynak" bağlantısı (turkalemiyiz.com) yalnız siz tıklarsanız ve tarayıcınızın normal bir sekmesinde açılır.</p>
+
+  <h2>Değişiklikler</h2>
+  <p>Bu politika değişirse güncel hâli bu sayfada yayımlanır ve en üstteki tarih güncellenir. Veri işleme biçimini değiştiren bir güncelleme yapılırsa bu, eklentinin mağaza sayfasında da açıkça belirtilir.</p>
+
+  <h2>İletişim</h2>
+  <p>Sorularınız için proje sayfasında bir konu (issue) açabilirsiniz: <a href="https://github.com/fkaanuslu/AntiTurkishPurism/issues">github.com/fkaanuslu/AntiTurkishPurism/issues</a></p>
+
+  <h3>English summary</h3>
+  <p class="en">Türkçeye Suikast does <strong>not collect, store or transmit any personal or browsing data</strong>. The extension reads page text (and the text of the focused text field) only to compare it locally with the bundled dictionary. That text never leaves your device. Your preferences are kept only in <code>chrome.storage.local</code> on your device: on/off state, hover setting, muted words and disabled site names. The extension has no server, analytics, ads or remote code, and shares no data with third parties.</p>
+</main>
+</body>
+</html>

@@ -17,23 +17,25 @@ Yüklenecek dosya: `dist/turkceye-suikast-1.0.0.zip` (`python tools/package.py` 
 
 **Ayrıntılı açıklama / Description:** (aynı metin `store/description.txt` dosyasında da var)
 
+> Not: Kitabın tanıtım yazısı, şiir ve istatistikler açıklamaya konmamalı. Google bunları "Anahtar Kelime Spam'i" (Yellow Argon) sayıp reddetti. Açıklama, eklentinin ne yaptığını anlatmalı.
+
 ```
-Türkçe, dünyada en çok konuşulan 5. dildir. 12 milyon kilometrekarede, yaklaşık 300 milyon insan Türkçe konuşmaktadır. Birçok yabancı Türkolog ve filolog, ana dilimiz Türkçenin mükemmelliği karşısında hayranlıklarını ifade etmektedirler.
+Türkçeye Suikast, okuduğunuz web sayfalarındaki uydurukça kelimelerin altını çizer ve bu kelimelerin yerleşik Türkçe karşılıklarını gösterir.
 
-Mesela A. Toynbee; Orta Asya’dan gelen göçebe Türklerin sayı üstünlükleri olmamasına rağmen iki asır gibi kısa bir sürede Anadolu’yu Türkleştirmesinin, zorla ve kılıç kuvvetiyle olmadığını belirterek: “Bu, Türk dilinin fevkalade gücü ile meydana gelmiştir.” demektedir.
+NASIL ÇALIŞIR?
+• Sayfadaki uydurukça kelimeler, çekimli hâlleriyle birlikte kırmızı dalgalı bir çizgiyle işaretlenir.
+• Kelimenin üzerine gelince ya da tıklayınca karşılıkları küçük bir kartta görünür (ör. yanıt → cevap, sorun → mesele, birey → fert).
+• Yazı kutularında bir karşılığa tıklayarak kelimeyi değiştirebilir, "Geri al" ile eski hâline döndürebilirsiniz.
 
-20. asrın başına kadar Türk Dünyasında alfabe ve dil birliği vardı. Adriyatik’ten Çin Seddi’ne kadar Türkçe yazarak, konuşarak gidilebiliyordu. İstanbul’da çıkan bir gazete ve dergi, Bakü, Kırım, Kazan, Taşkent, Kaşgar ve Kerkük gibi Türk yurtlarında okunup anlaşılabiliyordu.
+DİĞER ÖZELLİKLER
+• 2.600'ü aşkın maddelik sözlük eklentiyle birlikte gelir; internet bağlantısı gerektirmez.
+• Eklenti penceresinde sayfadaki kelimelerin listesi ve sözlükte arama bulunur.
+• İstemediğiniz bir kelimeyi ya da siteyi tek tıkla kapatabilirsiniz.
 
-Türk milletinin tarihte maruz kaldığı en büyük facialardan biri de geçen asrın ilk çeyreğinde başlayan ve günümüzde de devam etmekte olan “öztürkçe” denilen “uydurma” dil furyasıdır.
+GİZLİLİK
+Tüm işlemler cihazınızda yapılır. Hiçbir veri toplanmaz, hiçbir yere gönderilmez.
 
-Üstad Necip Fazıl da bu faciayı şöyle dile getirmiştir:
-
-Ruhsal, parasal, soyut, boyut, yaşam, eğilim.
-Ya bunlar Türkçe değil, yahut ben Türk değilim.
-Oysa hâlis Türk benim, bunlar işgalcilerim.
-Allah Türk’ü korusun, yalnız bunu dilerim.
-
-Bu tahribatı dile getiren ilim ve fikir erbâbının yazılarını bir araya getiren Türkçeye Suikast! kitabından ilhamla, bu birikimi Türk kültürüne bir hizmet olmak üzere uygulama hâline getirdik: Okuduğunuz sayfalardaki uydurma kelimelerin altı çizilir, asıl Türkçe karşılıkları gösterilir.
+Eklenti, adını Numan Aydoğan Ünal'ın "Türkçeye Suikast!" kitabından alır.
 ```
 
 **Kategori / Category:** Eğitim (Education). Bu yoksa: Araçlar (Tools)
@@ -88,9 +90,10 @@ Eklentinin tek işlevi, kullanıcının okuduğu herhangi bir web sayfasındaki 
 
 **Gizlilik politikası URL'si:**
 ```
-https://github.com/fkaanuslu/AntiTurkishPurism/blob/main/PRIVACY.md
+https://fkaanuslu.github.io/AntiTurkishPurism/privacy.html
 ```
-(Bu bağlantının çalışması için `PRIVACY.md`'nin GitHub'a gönderilmiş ve deponun herkese açık olması gerekir.)
+Bu adres GitHub Pages üzerinden yayınlanır (`docs/privacy.html`). Çalışması için depoda Settings → Pages → "Deploy from a branch" → `main` / `/docs` seçili olmalı.
+Eski adres (`github.com/.../blob/main/PRIVACY.md`) GitHub'ın kod görüntüleme sayfasıdır. İnceleme ekibi bu adrese "ulaşılamıyor" dediği için Pages adresine geçildi.
 
 ## 4. Dağıtım (Distribution)
 
